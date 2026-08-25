@@ -1,0 +1,49 @@
+{
+  "claim_boundary": "This minimal OpenScience directory supports OIBench++ benchmark inspection only. It is not an analyzer release, SOTA reproduction package, discovery ledger, dynamic validation artifact, or community-confirmed bug ledger.",
+  "counts": {
+    "controlled_fixture_files": 5,
+    "controlled_role_counts": {
+      "guarded-negative": 20,
+      "mechanism-positive": 45,
+      "provider-consumer-positive": 20,
+      "unsupported-contract-backlog": 10
+    },
+    "controlled_variants": 95,
+    "public_contract_family_counts": {
+      "advanced-pointer-remaining-span-contract": 1,
+      "allocation-size-arithmetic-contract": 1,
+      "counted-message-array-contract": 1,
+      "declared-record-size-contract": 1,
+      "descriptor-size-equality-contract": 1,
+      "external-index-domain-contract": 1,
+      "external-name-terminator-contract": 2,
+      "fixed-buffer-terminator-contract": 1,
+      "fixed-destination-copy-contract": 1,
+      "fixed-member-copy-length-contract": 1,
+      "header-plus-counted-tail-contract": 1,
+      "length-derived-next-pointer-contract": 1,
+      "metadata-record-nested-offset-contract": 1,
+      "nested-payload-span-contract": 1,
+      "offset-plus-string-span-contract": 1,
+      "provider-byte-count-to-item-count-contract": 1,
+      "record-walk-span-contract": 1,
+      "remaining-destination-capacity-contract": 1,
+      "reported-count-array-domain-contract": 1
+    },
+    "public_fix_descriptors": 20,
+    "semantic_cells": 20
+  },
+  "failure_count": 0,
+  "failures": [],
+  "forbidden_claim": "Do not infer author identity, exact Linux repair locations, new bugs, blind recall, analyzer precision, or community confirmation from these redacted data.",
+  "ready": true,
+  "redaction_gate": {
+    "failure_count": 0,
+    "findings": [],
+    "ready": true,
+    "status": "pass"
+  },
+  "schema": "kitemguard.open_science.oibenchpp_minimal.validation.v1",
+  "status": "pass",
+  "version": 1
+}

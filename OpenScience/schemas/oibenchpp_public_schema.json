@@ -1,0 +1,21 @@
+{
+  "common_fields": {
+    "claim_boundary": "What the row may support during review.",
+    "forbidden_claim": "What the row must not be used to claim."
+  },
+  "schema": "kitemguard.open_science.oibenchpp_minimal.schema.v1",
+  "tracks": {
+    "controlled_variants": "95 fixture-backed proof-shape variants; synthetic, not community-confirmed bugs.",
+    "public_fix_descriptors": "20 redacted public historical-fix descriptors with no exact source or patch identity.",
+    "semantic_cells": "20 cells formed by five contract families times four proof roles."
+  },
+  "version": 1,
+  "withheld_fields": [
+    "commit hashes and parent commits",
+    "mailing-list URLs and message identifiers",
+    "author, reviewer, reporter, and signer identities",
+    "verbatim patch subjects or titles",
+    "exact Linux source paths, function names, line numbers, hunks, and copied source expressions",
+    "local machine paths and internal project working-directory names"
+  ]
+}

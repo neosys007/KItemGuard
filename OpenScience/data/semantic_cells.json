@@ -1,0 +1,437 @@
+[
+  {
+    "benchmark_role": "guarded-negative",
+    "bug_family": "oibenchpp-cstring-termination",
+    "case_count": 4,
+    "case_ids": [
+      "CV-086",
+      "CV-087",
+      "CV-088",
+      "CV-089"
+    ],
+    "cell_id": "CELL-01",
+    "obligation_kinds": [
+      "O_TERM"
+    ],
+    "polarity_set": [
+      "safe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "mechanism-positive",
+    "bug_family": "oibenchpp-cstring-termination",
+    "case_count": 9,
+    "case_ids": [
+      "CV-077",
+      "CV-078",
+      "CV-079",
+      "CV-080",
+      "CV-081",
+      "CV-082",
+      "CV-083",
+      "CV-084",
+      "CV-085"
+    ],
+    "cell_id": "CELL-02",
+    "obligation_kinds": [
+      "O_TERM"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "provider-consumer-positive",
+    "bug_family": "oibenchpp-cstring-termination",
+    "case_count": 4,
+    "case_ids": [
+      "CV-090",
+      "CV-091",
+      "CV-092",
+      "CV-093"
+    ],
+    "cell_id": "CELL-03",
+    "obligation_kinds": [
+      "O_TERM"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "unsupported-contract-backlog",
+    "bug_family": "oibenchpp-cstring-termination",
+    "case_count": 2,
+    "case_ids": [
+      "CV-094",
+      "CV-095"
+    ],
+    "cell_id": "CELL-04",
+    "obligation_kinds": [
+      "O_TERM"
+    ],
+    "polarity_set": [
+      "model_gap"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "guarded-negative",
+    "bug_family": "oibenchpp-current-item-length",
+    "case_count": 4,
+    "case_ids": [
+      "CV-048",
+      "CV-049",
+      "CV-050",
+      "CV-051"
+    ],
+    "cell_id": "CELL-05",
+    "obligation_kinds": [
+      "O_LEN"
+    ],
+    "polarity_set": [
+      "safe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "mechanism-positive",
+    "bug_family": "oibenchpp-current-item-length",
+    "case_count": 9,
+    "case_ids": [
+      "CV-039",
+      "CV-040",
+      "CV-041",
+      "CV-042",
+      "CV-043",
+      "CV-044",
+      "CV-045",
+      "CV-046",
+      "CV-047"
+    ],
+    "cell_id": "CELL-06",
+    "obligation_kinds": [
+      "O_LEN"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "provider-consumer-positive",
+    "bug_family": "oibenchpp-current-item-length",
+    "case_count": 4,
+    "case_ids": [
+      "CV-052",
+      "CV-053",
+      "CV-054",
+      "CV-055"
+    ],
+    "cell_id": "CELL-07",
+    "obligation_kinds": [
+      "O_LEN"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "unsupported-contract-backlog",
+    "bug_family": "oibenchpp-current-item-length",
+    "case_count": 2,
+    "case_ids": [
+      "CV-056",
+      "CV-057"
+    ],
+    "cell_id": "CELL-08",
+    "obligation_kinds": [
+      "O_LEN"
+    ],
+    "polarity_set": [
+      "model_gap"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "guarded-negative",
+    "bug_family": "oibenchpp-destination-extent",
+    "case_count": 4,
+    "case_ids": [
+      "CV-010",
+      "CV-011",
+      "CV-012",
+      "CV-013"
+    ],
+    "cell_id": "CELL-09",
+    "obligation_kinds": [
+      "O_DST"
+    ],
+    "polarity_set": [
+      "safe"
+    ],
+    "required_proof_layers": [
+      "destination"
+    ]
+  },
+  {
+    "benchmark_role": "mechanism-positive",
+    "bug_family": "oibenchpp-destination-extent",
+    "case_count": 9,
+    "case_ids": [
+      "CV-001",
+      "CV-002",
+      "CV-003",
+      "CV-004",
+      "CV-005",
+      "CV-006",
+      "CV-007",
+      "CV-008",
+      "CV-009"
+    ],
+    "cell_id": "CELL-10",
+    "obligation_kinds": [
+      "O_DST"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "destination"
+    ]
+  },
+  {
+    "benchmark_role": "provider-consumer-positive",
+    "bug_family": "oibenchpp-destination-extent",
+    "case_count": 4,
+    "case_ids": [
+      "CV-014",
+      "CV-015",
+      "CV-016",
+      "CV-017"
+    ],
+    "cell_id": "CELL-11",
+    "obligation_kinds": [
+      "O_DST"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "destination"
+    ]
+  },
+  {
+    "benchmark_role": "unsupported-contract-backlog",
+    "bug_family": "oibenchpp-destination-extent",
+    "case_count": 2,
+    "case_ids": [
+      "CV-018",
+      "CV-019"
+    ],
+    "cell_id": "CELL-12",
+    "obligation_kinds": [
+      "O_DST"
+    ],
+    "polarity_set": [
+      "model_gap"
+    ],
+    "required_proof_layers": [
+      "destination"
+    ]
+  },
+  {
+    "benchmark_role": "guarded-negative",
+    "bug_family": "oibenchpp-nested-offset-span",
+    "case_count": 4,
+    "case_ids": [
+      "CV-067",
+      "CV-068",
+      "CV-069",
+      "CV-070"
+    ],
+    "cell_id": "CELL-13",
+    "obligation_kinds": [
+      "O_SPAN"
+    ],
+    "polarity_set": [
+      "safe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "mechanism-positive",
+    "bug_family": "oibenchpp-nested-offset-span",
+    "case_count": 9,
+    "case_ids": [
+      "CV-058",
+      "CV-059",
+      "CV-060",
+      "CV-061",
+      "CV-062",
+      "CV-063",
+      "CV-064",
+      "CV-065",
+      "CV-066"
+    ],
+    "cell_id": "CELL-14",
+    "obligation_kinds": [
+      "O_SPAN"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "provider-consumer-positive",
+    "bug_family": "oibenchpp-nested-offset-span",
+    "case_count": 4,
+    "case_ids": [
+      "CV-071",
+      "CV-072",
+      "CV-073",
+      "CV-074"
+    ],
+    "cell_id": "CELL-15",
+    "obligation_kinds": [
+      "O_SPAN"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "unsupported-contract-backlog",
+    "bug_family": "oibenchpp-nested-offset-span",
+    "case_count": 2,
+    "case_ids": [
+      "CV-075",
+      "CV-076"
+    ],
+    "cell_id": "CELL-16",
+    "obligation_kinds": [
+      "O_SPAN"
+    ],
+    "polarity_set": [
+      "model_gap"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "guarded-negative",
+    "bug_family": "oibenchpp-semantic-index-domain",
+    "case_count": 4,
+    "case_ids": [
+      "CV-029",
+      "CV-030",
+      "CV-031",
+      "CV-032"
+    ],
+    "cell_id": "CELL-17",
+    "obligation_kinds": [
+      "O_INDEX"
+    ],
+    "polarity_set": [
+      "safe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "mechanism-positive",
+    "bug_family": "oibenchpp-semantic-index-domain",
+    "case_count": 9,
+    "case_ids": [
+      "CV-020",
+      "CV-021",
+      "CV-022",
+      "CV-023",
+      "CV-024",
+      "CV-025",
+      "CV-026",
+      "CV-027",
+      "CV-028"
+    ],
+    "cell_id": "CELL-18",
+    "obligation_kinds": [
+      "O_INDEX"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "provider-consumer-positive",
+    "bug_family": "oibenchpp-semantic-index-domain",
+    "case_count": 4,
+    "case_ids": [
+      "CV-033",
+      "CV-034",
+      "CV-035",
+      "CV-036"
+    ],
+    "cell_id": "CELL-19",
+    "obligation_kinds": [
+      "O_INDEX"
+    ],
+    "polarity_set": [
+      "unsafe"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  },
+  {
+    "benchmark_role": "unsupported-contract-backlog",
+    "bug_family": "oibenchpp-semantic-index-domain",
+    "case_count": 2,
+    "case_ids": [
+      "CV-037",
+      "CV-038"
+    ],
+    "cell_id": "CELL-20",
+    "obligation_kinds": [
+      "O_INDEX"
+    ],
+    "polarity_set": [
+      "model_gap"
+    ],
+    "required_proof_layers": [
+      "current_item"
+    ]
+  }
+]
